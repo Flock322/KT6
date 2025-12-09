@@ -1,0 +1,81 @@
+body {
+    background: #2c2c2c;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.start-screen {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.start-title {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        "mail finance internet photos"
+        "calendar calendar weather news"
+        "calendar calendar health music"
+        "games games messaging maps"
+        "games games gallery gallery";
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tile {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.tile:hover {
+    transform: scale(1.03);
+}
+
+.tile span {
+    font-size: 25px;
+}
+
+.mail { grid-area: mail; }
+.finance { grid-area: finance; }
+.internet { grid-area: internet; }
+.photos { grid-area: photos; }
+.calendar { grid-area: calendar; }
+.weather { grid-area: weather; }
+.news { grid-area: news; }
+.music { grid-area: music; }
+.health { grid-area: health; }
+.games { grid-area: games; }
+.messaging { grid-area: messaging; }
+.maps { grid-area: maps; }
+.gallery { grid-area: gallery; }
+
+.mail { background: #0078d4; }
+.finance { background: #107c10; }
+.internet { background: #00b4f0; }
+.photos { background: #005a9e; }
+.calendar { background: #6200ea; }
+.weather { background: #009688; }
+.news { background: #d81b60; }
+.music { background: #22f817; }
+.health { background: #00f5b0; }
+.games { background: #ff9900; }
+.messaging { background: #9c27b0; }
+.maps { background: #2196f3; }
+.gallery { background: #3f51b5; }
